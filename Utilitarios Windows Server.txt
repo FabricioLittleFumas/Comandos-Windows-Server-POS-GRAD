@@ -1,0 +1,17 @@
+Para fazer um backup do windows máquina normal -- qualquer computador
+ir em configuração do Windows (WIN + I)
+
+se o idioma estiver em português
+no campo de busca digito 
+	recuperacao 
+		vou em recurepação
+		clico em Criar uma unidade de recuperação 
+		lá vai indicar quais pastas e arquivos de sistemas serão recuperados.
+msav para ativar o antivirus 
+
+scandisk 
+para verificar erros logicos nas unidades de armazenamento
+DEFRAG
+para desfragmentar o disco e melhorar o desempenho que estao gravados de forma descontinuada
+
+ 
